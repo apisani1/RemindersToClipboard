@@ -1,0 +1,10 @@
+# Signed copies of the shortcut
+*.shortcut
+!*(unsigned).shortcut
+
+# Older version
+Using the Pythonista app*
+
+# Clutter
+.DS_Store
+__pycache__/
